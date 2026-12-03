@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:17:44Z
+  collectedAt: 2026-12-03T00:24:49Z
 timeline:
   created: 2023-02-17
   lastCommit: 2025-08-15
@@ -15,63 +15,63 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 9643
+  star: 9647
   watcher: 29
   fork: 111
   release: 0
   contributor: 4
   pullRequest: 5
-  issue: 2570
+  issue: 2571
 language:
   Shell: 98
 totalBytes: 98
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
-    closedIssue: 4
-    openIssue: 45
+    closedIssue: 2
+    openIssue: 44
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 0
-    closedIssue: 18
-    openIssue: 81
+    closedIssue: 17
+    openIssue: 82
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 42
-    openIssue: 97
+    openIssue: 98
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 0
     mergedPR: 0
     openPR: 0
-    closedIssue: 152
-    openIssue: 150
+    closedIssue: 148
+    openIssue: 149
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 0
     mergedPR: 0
     openPR: 1
-    closedIssue: 326
-    openIssue: 206
+    closedIssue: 325
+    openIssue: 207
     commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 0
     mergedPR: 0
     openPR: 1
-    closedIssue: 756
+    closedIssue: 752
     openIssue: 330
     commit: 1
 total:
@@ -79,11 +79,11 @@ total:
   mergedPR: 1
   openPR: 1
   closedIssue: 2109
-  openIssue: 461
+  openIssue: 462
   commit: 30
 ---
 path: /home/runner/.x-repo/github.com/orbstack/orbstack
-collectedAt: 2026-12-01T19:17:45Z
+collectedAt: 2026-12-03T00:24:49Z
 loc:
   Zsh:
     code: 1
