@@ -38,6 +38,17 @@
     - nixpkgs.bu5hq@simplelogin.com
   licenses:
     - Unfree
+- repo: nix_stable_26_11
+  srcname: orbstack
+  visiblename: orbstack
+  version: 2.2.4-21120
+  origversion: null
+  status: outdated
+  summary: Fast, light, and easy way to run Docker containers and Linux machines
+  maintainers:
+    - nixpkgs.bu5hq@simplelogin.com
+  licenses:
+    - Unfree
 - repo: nix_unstable
   srcname: orbstack
   visiblename: orbstack
