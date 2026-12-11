@@ -29,22 +29,22 @@ Total: **1** lines of code across **2** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,672 · **Forks**: 112 · **Open issues**: 2,582 · **Contributors**: 4
+- **Stars**: 9,676 · **Forks**: 112 · **Open issues**: 2,585 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 2292 · **Open issues**: 290 · **Commits**: 30
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 2301 · **Open issues**: 284 · **Commits**: 30
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 37 | 6 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 72 | 21 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 117 | 26 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 235 | 50 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 1 | 438 | 97 | 0 |
-| last720d | 2024-12-20 | 0 | 0 | 1 | 889 | 184 | 1 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 37 | 7 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 76 | 17 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 123 | 22 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 240 | 47 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 1 | 444 | 93 | 0 |
+| last720d | 2024-12-21 | 0 | 0 | 1 | 894 | 180 | 1 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for orbstack lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:09:33Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:36:40Z._
