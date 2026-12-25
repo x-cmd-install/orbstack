@@ -1,7 +1,7 @@
 - repo: homebrew_casks
   srcname: orbstack
   visiblename: OrbStack
-  version: 2.2.5
+  version: 2.3.1
   origversion: null
   status: newest
   summary: Replacement for Docker Desktop
