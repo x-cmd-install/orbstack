@@ -29,30 +29,22 @@ Total: **1** lines of code across **2** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,708 · **Forks**: 115 · **Open issues**: 2,608 · **Contributors**: 4
+- **Stars**: 9,711 · **Forks**: 115 · **Open issues**: 2,614 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 2315 · **Open issues**: 293 · **Commits**: 30
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 2316 · **Open issues**: 298 · **Commits**: 30
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 29 | 16 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 69 | 23 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 115 | 31 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 0 | 235 | 52 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 1 | 445 | 103 | 0 |
-| last720d | 2025-01-04 | 0 | 0 | 1 | 892 | 187 | 1 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/orbstack). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.2.4-21120` | ⚠️ outdated |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 28 | 21 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 69 | 27 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 0 | 115 | 36 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 0 | 235 | 57 | 0 |
+| 360d | 2025-12-31 | 0 | 0 | 1 | 445 | 108 | 0 |
+| last720d | 2025-01-05 | 0 | 0 | 1 | 892 | 192 | 1 |
 
 ## Improve this data
 
@@ -63,4 +55,4 @@ Install metadata for orbstack lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:18:55Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:56:08Z._
